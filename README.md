@@ -1,6 +1,8 @@
 ## Olá mundo, eu sou Felipe Kaio 👋
 
-- Estudando ferramentaas novas: Java, Springboot, Angular, PostegreeSQL.
+PHP; JS; HTML/CSS; NODE.JS; REACT; ANGULAR; CAKEPHP; ADONIS.JS
+
+- Desenvolvedor pela Sefin(Secretaria de Financias de São Gonçalo do Amarante)
 - Cursando Engenharia de Software
 
 <div style="display: inline_block"><br>
