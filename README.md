@@ -23,7 +23,7 @@
 
 ### 👨‍💻 Sobre mim
 
-Sou **Desenvolvedor Full Stack** e estudante de **Engenharia de Software**. Atualmente atuo como **Assessor de Desenvolvimento** na **Secretaria de Finanças (SEFIN) de São Gonçalo do Amarante**.
+Sou **Desenvolvedor Full Stack** e estudante de **Engenharia de Software**. Atualmente atuo como **Assessor de Desenvolvimento** na **Secretaria de Administração (SEAD) de São Gonçalo do Amarante**.
 
 No meu dia a dia, foco na arquitetura e desenvolvimento de sistemas corporativos e governamentais — especialmente voltados para **Gestão de Pessoas (RH)** e **Gestão Financeira** — buscando sempre código limpo, performance, segurança e uma boa experiência para quem utiliza os sistemas na ponta.
 
