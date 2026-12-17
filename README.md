@@ -61,11 +61,11 @@ No meu dia a dia, foco na arquitetura e desenvolvimento de sistemas corporativos
 
 ### 📊 Estatísticas no GitHub
 
-> **Dica:** Para que os gráficos abaixo funcionem, substitua `SEU-USUARIO-GITHUB` pelo seu username exato do GitHub.
+
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO-GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO-GITHUB&layout=compact&langs_count=6&theme=tokyonight&locale=pt-br"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Felipe-Kaio&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felipe-Kaio&layout=compact&langs_count=6&theme=tokyonight&locale=pt-br"/>
 </div>
 
 <br>
